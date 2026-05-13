@@ -1,0 +1,41 @@
+*.swp
+__pycache__
+.pytest_cache
+.venv
+*.egg-info
+
+# CDK asset staging directory
+.cdk.staging
+cdk.out
+
+# Demo artifacts
+response.json
+titan-response.json
+*.json.tmp
+
+# Editor backups
+*.bak
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+*.pem
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# AWS
+.aws/
+credentials
+
+# Node (in case anything pulls it in)
+node_modules/
+
